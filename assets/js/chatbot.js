@@ -62,7 +62,7 @@
     },
     {
       keywords: ['project', 'website', 'build'],
-      reply: 'Bhavya’s projects include a streetwear storefront, a computer quiz, a Cristiano Ronaldo tribute and a shopping cart experiment. Find the code and demos on the [projects page](projects.html).'
+      reply: 'Bhavya’s projects include a streetwear storefront, a computer quiz, a Cristiano Ronaldo tribute, a shopping cart experiment, LLM Pipeline Explorer, Perplexity Explorer and Groq Clone. Find the code and demos on the [projects page](projects.html).'
     },
     {
       keywords: ['skills', 'python', 'html', 'css'],
