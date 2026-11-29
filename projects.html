@@ -3,8 +3,8 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Projects & Laboratories | Bhavya Manish Sheth</title>
-  <meta name="description" content="Technical projects and software developments by Bhavya Manish Sheth in Artificial Intelligence, Machine Learning, and Web Engineering.">
+  <title>Projects and S&amp;AI contributions | Bhavya Manish Sheth</title>
+  <meta name="description" content="Four web projects and ten S&amp;AI open-source pull requests by Bhavya Manish Sheth.">
 
   <!-- Typography -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -16,7 +16,7 @@
 <body>
 
   <!-- Ambient Dynamic Particle Background -->
-  <canvas id="ambient-canvas"></canvas>
+  <canvas id="ambient-canvas" aria-hidden="true"></canvas>
 
   <!-- Site Header -->
   <header class="site-header">
@@ -32,7 +32,7 @@
       <ul class="nav-menu" id="navMenu">
         <li><a href="index.html" class="nav-link">Home</a></li>
         <li><a href="about.html" class="nav-link">About</a></li>
-        <li><a href="projects.html" class="nav-link active">Projects</a></li>
+        <li><a href="projects.html" class="nav-link active" aria-current="page">Projects</a></li>
         <li><a href="hobbies.html" class="nav-link">Hobbies</a></li>
         <li><a href="contact.html" class="nav-link">Contact</a></li>
       </ul>
@@ -42,188 +42,91 @@
           <span class="status-dot"></span>
           <span>shethbhavyam211@gmail.com</span>
         </a>
-        <button class="mobile-toggle" id="mobileToggle" aria-label="Toggle Navigation">☰</button>
+        <button class="mobile-toggle" id="mobileToggle" aria-label="Toggle navigation" aria-expanded="false" aria-controls="navMenu">☰</button>
       </div>
     </div>
   </header>
 
-  <!-- Page Header -->
-  <section style="padding: 60px 0 30px 0;">
-    <div class="container">
-      <span class="section-tag">ENGINEERING PORTFOLIO</span>
-      <h1 style="font-size: clamp(2.4rem, 4vw, 3.4rem); margin-bottom: 16px;">
-        Projects & <span class="text-gradient">Technical Works</span>
-      </h1>
-      <p style="color: var(--text-muted); font-size: 1.15rem; max-width: 780px;">
-        A curated showcase of applications, machine learning experiments, and algorithmic tools engineered during my first year in computer science.
-      </p>
+  <main>
+    <section class="container">
+      <p class="eyebrow">Web development</p><h1 class="folio-heading">Projects</h1>
+      <p class="lead">Four websites I built while exploring storefront design, interactive quizzes and visual storytelling.</p>
+      <div class="folio-links project-jump"><a href="#contributions">Jump to S&amp;AI open-source contributions</a></div>
+      <div class="folio-grid project-grid">
+        <article class="folio-card">
+          <p class="eyebrow">HTML · CSS</p><h2>Nirman Streetwear</h2>
+          <p>A streetwear brand needs a way to introduce a collection and let visitors compare pieces at a glance. I built a single-page lookbook for the Nirman hackathon with a featured drop, product photography, descriptions and sale prices.</p><p>The HTML defines the collection and product cards. A shared stylesheet controls the layout, discount badges and pricing so each item follows the same visual pattern.</p>
+          <div class="folio-links"><a href="https://nirman-hackathon-streetwear-brand-w.vercel.app/">Live website</a><a href="https://github.com/shethbhavyam211-ai/Nirman-Hackathon-Streetwear_Brand-Website-Code">GitHub repository</a></div>
+        </article>
+        <article class="folio-card">
+          <p class="eyebrow">TypeScript · React · HTML · CSS</p><h2>Computer Quiz</h2>
+          <p>I built a quiz website for people who want to test their computer knowledge and see how they did. A visitor chooses a quiz from the dashboard, answers questions and reaches a results screen.</p><p>The question sets live in a TypeScript data module. Separate dashboard, quiz and results components handle the stages, so adding questions does not require redesigning the screens.</p>
+          <div class="folio-links"><a href="https://bytestart-eight.vercel.app/">Live website</a><a href="https://github.com/shethbhavyam211-ai/Quiz-Website">GitHub repository (private)</a></div>
+        </article>
+        <article class="folio-card">
+          <p class="eyebrow">TypeScript · React · CSS</p><h2>CR7 Legacy</h2>
+          <p>I wanted football fans to be able to explore Cristiano Ronaldo’s career by milestone as well as by statistic. I built a tribute site that brings a career timeline, trophy collection and goal gallery together.</p><p>A shared data module supplies the React components. The timeline tells the story in order, while the statistics and gallery give visitors other ways into the same career.</p>
+          <div class="folio-links"><a href="https://cr7-legacy-tribute-site.vercel.app/">Live website</a><a href="https://github.com/shethbhavyam211-ai/CR7-Legacy-Tribute-Site">GitHub repository (private)</a></div>
+        </article>
+        <article class="folio-card">
+          <p class="eyebrow">TypeScript · JavaScript · CSS</p><h2>Morph Shop Magic</h2>
+          <p>I built a playful storefront to explore how product visuals and a small shopping cart could work together. Visitors can browse the shop, open a product and review their selections.</p><p>The catalog, product details and cart have separate routes. A shared cart store supplies the cart drawer and cart page so the selection follows the visitor through the shop.</p>
+          <div class="folio-links"><a href="https://morph-shop-magic-8uy4-zeta.vercel.app/">Live website</a><a href="https://github.com/shethbhavyam211-ai/morph-shop-magic">GitHub repository (private)</a></div>
+        </article></div>
+    </section>
+    <section class="container" id="contributions">
+      <p class="eyebrow">Open source · Systems &amp; AI</p><h2 class="folio-heading">S&amp;AI contributions</h2>
+      <p class="lead">I submitted ten pull requests to <a href="https://github.com/S-AI-Projects/algo">S-AI-Projects/algo</a>. My work focuses on making algorithm examples runnable, explaining their edge cases and checking their output.</p>
+      <p class="status-note">All ten pull requests were open on 29 November 2026.</p>
+      <div class="folio-links project-jump"><a href="https://sai-pr-status.vercel.app/#E26B07F0736">My PR status</a><a href="https://s-ai-projects.github.io/sai-project-tracker/#/students">Course project tracker</a></div>
+      <div class="folio-grid project-grid">
+        <article class="folio-card">
+          <p class="eyebrow">R61-T031</p><h3>Hierarchical clustering</h3><p>I made the Python example executable, traced the single-linkage merges and added a two-point check so readers can compare each step with the expected result.</p>
+          <a href="https://github.com/S-AI-Projects/algo/pull/52">Pull request #52</a>
+        </article>
+        <article class="folio-card">
+          <p class="eyebrow">R61-T032</p><h3>Priority scheduling</h3><p>I added a single-process example and checked its waiting and turnaround times. This tests the smallest valid input alongside the four-process schedule.</p>
+          <a href="https://github.com/S-AI-Projects/algo/pull/81">Pull request #81</a>
+        </article>
+        <article class="folio-card">
+          <p class="eyebrow">R61-T033</p><h3>Insertion sort</h3><p>I compared shifting elements with swapping adjacent elements. The worked examples show how the two implementations move values while producing the same sorted array.</p>
+          <a href="https://github.com/S-AI-Projects/algo/pull/82">Pull request #82</a>
+        </article>
+        <article class="folio-card">
+          <p class="eyebrow">R61-T034</p><h3>Rust functions</h3><p>I documented the return values of sum and a function returning unit, then tested zero and signed inputs so readers can check which properties hold across calls.</p>
+          <a href="https://github.com/S-AI-Projects/algo/pull/84">Pull request #84</a>
+        </article>
+        <article class="folio-card">
+          <p class="eyebrow">R61-T035</p><h3>LSTM reproducibility</h3><p>I made token ordering deterministic and checked the output across Python hash seeds. The same sentence now has a reproducible encoding and prediction.</p>
+          <a href="https://github.com/S-AI-Projects/algo/pull/85">Pull request #85</a>
+        </article>
+        <article class="folio-card">
+          <p class="eyebrow">R61-T036</p><h3>Graph reversal</h3><p>I clarified how the C++ example reverses adjacency lists and added a one-node graph. Compiling and checking both examples catches mistakes in edge direction and isolated-node handling.</p>
+          <a href="https://github.com/S-AI-Projects/algo/pull/86">Pull request #86</a>
+        </article>
+        <article class="folio-card">
+          <p class="eyebrow">R61-T037</p><h3>Priority queue</h3><p>I traced the Python queue after each operation and added an empty-queue case. A reader can now match the removal order and boundary behavior to the published output.</p>
+          <a href="https://github.com/S-AI-Projects/algo/pull/87">Pull request #87</a>
+        </article>
+        <article class="folio-card">
+          <p class="eyebrow">R61-T038</p><h3>Manacher’s algorithm</h3><p>I added a runnable Python example and documented what happens when the input collides with a sentinel character. The worked cases make that input limitation visible.</p>
+          <a href="https://github.com/S-AI-Projects/algo/pull/88">Pull request #88</a>
+        </article>
+        <article class="folio-card">
+          <p class="eyebrow">R61-T039</p><h3>Swift merge sort</h3><p>I added boundary cases and a small experiment with ArraySlice and array copies. The example lets readers observe when dividing the input introduces extra storage.</p>
+          <a href="https://github.com/S-AI-Projects/algo/pull/89">Pull request #89</a>
+        </article>
+        <article class="folio-card">
+          <p class="eyebrow">R61-T040</p><h3>Earliest deadline first</h3><p>I added a one-process schedule and tested the worked schedule against a deliberately changed waiting-time formula. The check catches a regression that the simple boundary case alone would miss.</p>
+          <a href="https://github.com/S-AI-Projects/algo/pull/90">Pull request #90</a>
+        </article></div>
+    </section>
+  </main>
 
-      <!-- Category Filter Tabs -->
-      <div style="display: flex; gap: 10px; margin-top: 26px; flex-wrap: wrap;">
-        <button class="filter-btn btn btn-primary" data-filter="all">All Projects</button>
-        <button class="filter-btn btn btn-secondary" data-filter="ai">🧠 AI & Machine Learning</button>
-        <button class="filter-btn btn btn-secondary" data-filter="web">💻 Web & Productivity</button>
-        <button class="filter-btn btn btn-secondary" data-filter="algo">⚡ Algorithms & Data</button>
-      </div>
-    </div>
-  </section>
-
-  <!-- Projects Grid -->
-  <section style="padding-top: 10px;">
-    <div class="container">
-      
-      <div class="cards-grid">
-        
-        <!-- Project 1: Academic Performance Predictor -->
-        <div class="glass-card project-card" data-category="ai">
-          <div style="display: flex; justify-content: space-between; align-items: flex-start;">
-            <div class="card-icon">🧠</div>
-            <span class="card-badge">MACHINE LEARNING</span>
-          </div>
-          <h3 style="font-size: 1.3rem; margin-bottom: 10px;">Academic Performance Predictor</h3>
-          <p style="color: var(--text-muted); font-size: 0.92rem; margin-bottom: 16px;">
-            A regression and classification ML model trained on student attendance records, daily study hours, and test habits to predict GPA outcomes.
-          </p>
-          <div class="tag-list" style="margin-bottom: 20px;">
-            <span class="tech-tag">Python</span>
-            <span class="tech-tag">Scikit-Learn</span>
-            <span class="tech-tag">Pandas</span>
-          </div>
-          <button class="btn btn-secondary btn-open-modal" data-project="grade-predictor" style="width: 100%;">
-            <span>Inspect Project Details ↗</span>
-          </button>
-        </div>
-
-        <!-- Project 2: Algorithm Visualizer -->
-        <div class="glass-card project-card" data-category="algo">
-          <div style="display: flex; justify-content: space-between; align-items: flex-start;">
-            <div class="card-icon">⚡</div>
-            <span class="card-badge">ALGORITHMS</span>
-          </div>
-          <h3 style="font-size: 1.3rem; margin-bottom: 10px;">Sorting & Pathfinding Visualizer</h3>
-          <p style="color: var(--text-muted); font-size: 0.92rem; margin-bottom: 16px;">
-            An interactive JavaScript canvas engine demonstrating sorting algorithms (Quick Sort, Merge Sort) and Dijkstra pathfinding step-by-step.
-          </p>
-          <div class="tag-list" style="margin-bottom: 20px;">
-            <span class="tech-tag">JavaScript</span>
-            <span class="tech-tag">HTML5 Canvas</span>
-            <span class="tech-tag">Data Structures</span>
-          </div>
-          <button class="btn btn-secondary btn-open-modal" data-project="algo-visualizer" style="width: 100%;">
-            <span>Inspect Project Details ↗</span>
-          </button>
-        </div>
-
-        <!-- Project 3: Bhavya-AI Assistant -->
-        <div class="glass-card project-card" data-category="ai">
-          <div style="display: flex; justify-content: space-between; align-items: flex-start;">
-            <div class="card-icon">🤖</div>
-            <span class="card-badge">AI AGENT</span>
-          </div>
-          <h3 style="font-size: 1.3rem; margin-bottom: 10px;">Bhavya-AI Portfolio Assistant</h3>
-          <p style="color: var(--text-muted); font-size: 0.92rem; margin-bottom: 16px;">
-            A responsive frontend conversational assistant equipped with domain-specific question answering and Web Audio API tone synthesis.
-          </p>
-          <div class="tag-list" style="margin-bottom: 20px;">
-            <span class="tech-tag">JavaScript</span>
-            <span class="tech-tag">Web Audio API</span>
-            <span class="tech-tag">UI/UX</span>
-          </div>
-          <button class="btn btn-secondary btn-open-modal" data-project="bhavya-ai" style="width: 100%;">
-            <span>Inspect Project Details ↗</span>
-          </button>
-        </div>
-
-        <!-- Project 4: Smart Task Tracker -->
-        <div class="glass-card project-card" data-category="web">
-          <div style="display: flex; justify-content: space-between; align-items: flex-start;">
-            <div class="card-icon">📝</div>
-            <span class="card-badge">PRODUCTIVITY</span>
-          </div>
-          <h3 style="font-size: 1.3rem; margin-bottom: 10px;">Smart Task & Study Habit Tracker</h3>
-          <p style="color: var(--text-muted); font-size: 0.92rem; margin-bottom: 16px;">
-            A modern, glassmorphic productivity application with local storage persistence, deadline alerts, and study session counters.
-          </p>
-          <div class="tag-list" style="margin-bottom: 20px;">
-            <span class="tech-tag">HTML5</span>
-            <span class="tech-tag">Vanilla CSS</span>
-            <span class="tech-tag">LocalStorage</span>
-          </div>
-          <button class="btn btn-secondary btn-open-modal" data-project="task-tracker" style="width: 100%;">
-            <span>Inspect Project Details ↗</span>
-          </button>
-        </div>
-
-        <!-- Project 5: Computer Vision Detector -->
-        <div class="glass-card project-card" data-category="ai">
-          <div style="display: flex; justify-content: space-between; align-items: flex-start;">
-            <div class="card-icon">👁️</div>
-            <span class="card-badge">COMPUTER VISION</span>
-          </div>
-          <h3 style="font-size: 1.3rem; margin-bottom: 10px;">Computer Vision Object Recognition</h3>
-          <p style="color: var(--text-muted); font-size: 0.92rem; margin-bottom: 16px;">
-            Experimenting with OpenCV and deep convolutional neural networks to perform real-time video feed classification and bounding box localization.
-          </p>
-          <div class="tag-list" style="margin-bottom: 20px;">
-            <span class="tech-tag">Python</span>
-            <span class="tech-tag">OpenCV</span>
-            <span class="tech-tag">PyTorch</span>
-          </div>
-          <button class="btn btn-secondary btn-open-modal" data-project="vision-detector" style="width: 100%;">
-            <span>Inspect Project Details ↗</span>
-          </button>
-        </div>
-
-        <!-- Project 6: CSV Data Analyzer -->
-        <div class="glass-card project-card" data-category="algo">
-          <div style="display: flex; justify-content: space-between; align-items: flex-start;">
-            <div class="card-icon">📊</div>
-            <span class="card-badge">DATA ANALYTICS</span>
-          </div>
-          <h3 style="font-size: 1.3rem; margin-bottom: 10px;">Automated CSV Data Analyzer</h3>
-          <p style="color: var(--text-muted); font-size: 0.92rem; margin-bottom: 16px;">
-            A Python utility to ingest raw spreadsheets, handle missing values, compute statistical metrics, and generate clean visualization plots.
-          </p>
-          <div class="tag-list" style="margin-bottom: 20px;">
-            <span class="tech-tag">Python</span>
-            <span class="tech-tag">Pandas</span>
-            <span class="tech-tag">Seaborn</span>
-          </div>
-          <button class="btn btn-secondary btn-open-modal" data-project="data-analyzer" style="width: 100%;">
-            <span>Inspect Project Details ↗</span>
-          </button>
-        </div>
-
-      </div>
-
-    </div>
-  </section>
-
-  <!-- Project Detail Modal -->
-  <div class="modal-overlay" id="projectModal">
-    <div class="modal-content">
-      <button class="modal-close" id="modalClose" aria-label="Close modal">✕</button>
-      <span class="card-badge" id="modalBadge">PROJECT</span>
-      <h3 style="font-size: 1.5rem; margin-bottom: 12px;" id="modalTitle">Project Title</h3>
-      <p style="color: var(--text-muted); font-size: 0.95rem; margin-bottom: 20px;" id="modalDescription">Description</p>
-      
-      <div style="margin-bottom: 20px;">
-        <h4 style="font-size: 0.95rem; color: var(--c-cream); margin-bottom: 8px;">Key Implementation Highlights:</h4>
-        <ul id="modalHighlights" style="padding-left: 20px; font-size: 0.9rem;"></ul>
-      </div>
-
-      <div>
-        <h4 style="font-size: 0.95rem; color: var(--c-mint); margin-bottom: 8px;">Technologies Applied:</h4>
-        <div class="tag-list" id="modalTechStack"></div>
-      </div>
-    </div>
-  </div>
-
-  <!-- Site Footer -->
   <footer class="site-footer">
     <div class="container footer-content">
       <div class="footer-text">
-        <strong style="color: #fff;">Bhavya Manish Sheth</strong> — Projects & Labs
+        <strong style="color: #fff;">Bhavya Manish Sheth</strong> — Projects and open source
         <div style="font-size: 0.82rem; color: var(--text-muted); margin-top: 4px;">
           Direct Contact: <a href="mailto:shethbhavyam211@gmail.com" style="color: var(--c-teal);">shethbhavyam211@gmail.com</a>
         </div>

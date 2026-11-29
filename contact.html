@@ -16,7 +16,7 @@
 <body>
 
   <!-- Ambient Dynamic Particle Background -->
-  <canvas id="ambient-canvas"></canvas>
+  <canvas id="ambient-canvas" aria-hidden="true"></canvas>
 
   <!-- Site Header -->
   <header class="site-header">
@@ -34,7 +34,7 @@
         <li><a href="about.html" class="nav-link">About</a></li>
         <li><a href="projects.html" class="nav-link">Projects</a></li>
         <li><a href="hobbies.html" class="nav-link">Hobbies</a></li>
-        <li><a href="contact.html" class="nav-link active">Contact</a></li>
+        <li><a href="contact.html" class="nav-link active" aria-current="page">Contact</a></li>
       </ul>
 
       <div class="nav-right-action">
@@ -42,141 +42,17 @@
           <span class="status-dot"></span>
           <span>shethbhavyam211@gmail.com</span>
         </a>
-        <button class="mobile-toggle" id="mobileToggle" aria-label="Toggle Navigation">☰</button>
+        <button class="mobile-toggle" id="mobileToggle" aria-label="Toggle navigation" aria-expanded="false" aria-controls="navMenu">☰</button>
       </div>
     </div>
   </header>
 
-  <!-- Page Header -->
-  <section style="padding: 60px 0 30px 0;">
-    <div class="container" style="text-align: center;">
-      <span class="section-tag">COMMUNICATION & INQUIRIES</span>
-      <h1 style="font-size: clamp(2.4rem, 4vw, 3.4rem); margin-bottom: 16px;">
-        Get in Touch with <span class="text-gradient">Bhavya Manish Sheth</span>
-      </h1>
-      <p style="color: var(--text-muted); font-size: 1.15rem; max-width: 680px; margin: 0 auto;">
-        Whether you have a question about my coursework, want to collaborate on a software project, or invite me to a student hackathon—feel free to drop a message!
-      </p>
-    </div>
-  </section>
+  <main>
+<section class="container"><p class="eyebrow">Contact</p><h1 class="folio-heading">Get in touch</h1><p class="lead">For questions about my work or ideas for a web project, email me or connect with me on LinkedIn.</p>
+  <div class="folio-card contact-list"><a href="mailto:shethbhavyam211@gmail.com"><strong>Email</strong><span>shethbhavyam211@gmail.com</span></a><a href="https://www.linkedin.com/in/bhavya-m-sheth-9118423bb/"><strong>LinkedIn</strong><span>Bhavya M Sheth</span></a><a href="https://github.com/shethbhavyam211-ai"><strong>GitHub</strong><span>@shethbhavyam211-ai</span></a></div>
+</section>
+  </main>
 
-  <!-- Contact Portal & Direct Cards -->
-  <section style="padding-top: 10px;">
-    <div class="container">
-      
-      <div style="display: grid; grid-template-columns: 1.15fr 0.85fr; gap: 40px; align-items: start;">
-        
-        <!-- Contact Form -->
-        <div class="contact-container">
-          <h2 style="font-size: 1.45rem; margin-bottom: 20px; display: flex; align-items: center; gap: 10px;">
-            <span>✉️ Send a Direct Message</span>
-          </h2>
-
-          <form id="contactForm">
-            <div class="form-group">
-              <label class="form-label" for="contactName">YOUR FULL NAME</label>
-              <input type="text" id="contactName" class="form-input" placeholder="e.g. Rahul Sharma or Dr. Vance" required>
-            </div>
-
-            <div class="form-group">
-              <label class="form-label" for="contactEmail">YOUR EMAIL ADDRESS</label>
-              <input type="email" id="contactEmail" class="form-input" placeholder="name@example.com" required>
-            </div>
-
-            <div class="form-group">
-              <label class="form-label" for="contactSubject">TOPIC / REASON FOR CONNECTING</label>
-              <select id="contactSubject" class="form-input" style="background: rgba(14, 25, 69, 0.95);">
-                <option value="collaboration">🤝 Software & Hackathon Collaboration</option>
-                <option value="project-inquiry">🧠 AI & Machine Learning Discussion</option>
-                <option value="general-networking">💬 General Networking & Hello</option>
-                <option value="mentorship">🎓 Academic Guidance / Mentorship</option>
-              </select>
-            </div>
-
-            <div class="form-group">
-              <label class="form-label" for="contactMessage">YOUR MESSAGE</label>
-              <textarea id="contactMessage" class="form-textarea" placeholder="Write your message here..." required></textarea>
-            </div>
-
-            <button type="submit" class="btn btn-primary" id="btnSendMessage" style="width: 100%;">
-              <span>Send Message 🚀</span>
-            </button>
-          </form>
-
-          <!-- Confirmation Banner -->
-          <div id="contactSuccessMsg" style="display: none; margin-top: 20px; padding: 16px; border-radius: var(--radius-sm); background: rgba(79, 212, 210, 0.12); border: 1px solid var(--c-teal); color: var(--c-cream); font-family: var(--font-mono); font-size: 0.88rem;">
-            ✅ <strong>Message Received:</strong> Thank you for reaching out! Your message has been logged, and Bhavya will get back to you at your provided email promptly.
-          </div>
-        </div>
-
-        <!-- Direct Connect Channels -->
-        <div style="display: flex; flex-direction: column; gap: 24px;">
-          
-          <!-- Primary Email Card -->
-          <div class="glass-card" style="border-color: var(--border-accent); background: linear-gradient(135deg, rgba(19, 44, 145, 0.4), rgba(41, 112, 219, 0.2));">
-            <span class="card-badge" style="background: var(--c-cream); color: #10215e; font-weight: bold;">PRIMARY EMAIL CHANNEL</span>
-            <h3 style="font-size: 1.3rem; margin-bottom: 8px; color: #fff;">shethbhavyam211@gmail.com</h3>
-            <p style="color: var(--text-muted); font-size: 0.9rem; margin-bottom: 18px;">
-              Direct inbox for all academic, project, and personal communications. Checked daily.
-            </p>
-
-            <div style="display: flex; flex-direction: column; gap: 10px;">
-              <a href="mailto:shethbhavyam211@gmail.com" class="btn btn-primary" style="width: 100%;">
-                <span>✉️ Open Mail Client</span>
-              </a>
-              <button class="btn btn-secondary btn-copy-email" style="width: 100%;">
-                <span>📋 Copy Email Address</span>
-              </button>
-            </div>
-          </div>
-
-          <!-- Professional Profiles Card -->
-          <div class="glass-card">
-            <h3 style="font-size: 1.25rem; margin-bottom: 12px; color: var(--c-mint);">🌐 Professional Links</h3>
-            
-            <div style="display: flex; flex-direction: column; gap: 12px;">
-              <div style="background: rgba(19, 44, 145, 0.25); border: 1px solid var(--border-subtle); border-radius: var(--radius-sm); padding: 12px 16px; display: flex; justify-content: space-between; align-items: center;">
-                <div style="display: flex; align-items: center; gap: 10px;">
-                  <span style="font-size: 1.2rem;">💼</span>
-                  <div>
-                    <div style="font-weight: 600; color: #fff; font-size: 0.95rem;">LinkedIn</div>
-                    <div style="font-size: 0.78rem; color: var(--text-muted);">linkedin.com/in/bhavya-manish-sheth</div>
-                  </div>
-                </div>
-                <span class="mono" style="color: var(--c-cream); font-size: 0.8rem;">Ready to connect</span>
-              </div>
-
-              <div style="background: rgba(19, 44, 145, 0.25); border: 1px solid var(--border-subtle); border-radius: var(--radius-sm); padding: 12px 16px; display: flex; justify-content: space-between; align-items: center;">
-                <div style="display: flex; align-items: center; gap: 10px;">
-                  <span style="font-size: 1.2rem;">💻</span>
-                  <div>
-                    <div style="font-weight: 600; color: #fff; font-size: 0.95rem;">GitHub</div>
-                    <div style="font-size: 0.78rem; color: var(--text-muted);">github.com/bhavyasheth</div>
-                  </div>
-                </div>
-                <span class="mono" style="color: var(--c-cream); font-size: 0.8rem;">Active repos</span>
-              </div>
-            </div>
-          </div>
-
-          <!-- Academic Affiliation -->
-          <div class="glass-card" style="background: rgba(10, 20, 56, 0.5);">
-            <div style="font-family: var(--font-mono); font-size: 0.78rem; color: var(--c-cream); margin-bottom: 6px;">LOCATION & INSTITUTION</div>
-            <p style="color: var(--text-muted); font-size: 0.9rem; line-height: 1.6;">
-              Department of Computer Science & Engineering<br>
-              Specialization: Artificial Intelligence & Machine Learning<br>
-              Degree: B.Tech (Undergraduate, 1st Year)
-            </p>
-          </div>
-
-        </div>
-
-      </div>
-
-    </div>
-  </section>
-
-  <!-- Site Footer -->
   <footer class="site-footer">
     <div class="container footer-content">
       <div class="footer-text">
@@ -196,17 +72,5 @@
 
   <script src="assets/js/ambient.js"></script>
   <script src="assets/js/main.js"></script>
-  <script>
-    const form = document.getElementById('contactForm');
-    const successMsg = document.getElementById('contactSuccessMsg');
-    if (form && successMsg) {
-      form.addEventListener('submit', (e) => {
-        e.preventDefault();
-        successMsg.style.display = 'block';
-        form.reset();
-        successMsg.scrollIntoView({ behavior: 'smooth' });
-      });
-    }
-  </script>
 </body>
 </html>

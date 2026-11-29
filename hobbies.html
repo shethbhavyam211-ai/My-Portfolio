@@ -16,7 +16,7 @@
 <body>
 
   <!-- Ambient Dynamic Particle Background -->
-  <canvas id="ambient-canvas"></canvas>
+  <canvas id="ambient-canvas" aria-hidden="true"></canvas>
 
   <!-- Site Header -->
   <header class="site-header">
@@ -33,7 +33,7 @@
         <li><a href="index.html" class="nav-link">Home</a></li>
         <li><a href="about.html" class="nav-link">About</a></li>
         <li><a href="projects.html" class="nav-link">Projects</a></li>
-        <li><a href="hobbies.html" class="nav-link active">Hobbies</a></li>
+        <li><a href="hobbies.html" class="nav-link active" aria-current="page">Hobbies</a></li>
         <li><a href="contact.html" class="nav-link">Contact</a></li>
       </ul>
 
@@ -42,7 +42,7 @@
           <span class="status-dot"></span>
           <span>shethbhavyam211@gmail.com</span>
         </a>
-        <button class="mobile-toggle" id="mobileToggle" aria-label="Toggle Navigation">☰</button>
+        <button class="mobile-toggle" id="mobileToggle" aria-label="Toggle navigation" aria-expanded="false" aria-controls="navMenu">☰</button>
       </div>
     </div>
   </header>

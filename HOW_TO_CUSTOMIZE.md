@@ -18,10 +18,10 @@ The portfolio strictly implements the 5-color palette provided:
 ```
 Portfolio/
 ├── index.html              # Home Page with Bhavya-AI Chatbot & Overview
-├── about.html              # Biography, Academic Timeline & Skills
-├── projects.html           # 1st-Year Projects with Filter Tabs & Detail Modals
+├── about.html              # Biography, linked skill samples, degree and certificates
+├── projects.html           # Projects, demos and S&AI pull requests
 ├── hobbies.html            # Creative Coding Canvas, Astronomy Curiosity & Hobbies
-├── contact.html            # Transmission Portal & shethbhavyam211@gmail.com
+├── contact.html            # Email, LinkedIn and GitHub links
 ├── HOW_TO_CUSTOMIZE.md     # This Documentation Guide
 └── assets/
     ├── css/
@@ -30,41 +30,22 @@ Portfolio/
     │   ├── ambient.js      # Ambient Particle Background Canvas
     │   ├── chatbot.js      # Bhavya-AI Conversational Assistant with Audio
     │   ├── hobbies-canvas.js # Generative Art Visualizer Canvas
-    │   └── main.js         # Mobile Menu, Project Modals & Copy Email
+    │   └── main.js         # Mobile navigation
     └── images/
-        └── bhavya_avatar.jpg # Custom Professional Avatar of Bhavya
+        ├── bhavya_avatar.jpg # Bhavya’s portrait
+        └── certificates/   # Full-size achievement images
 ```
 
 ---
 
 ## 📧 Contact Information
 - **Primary Email**: `shethbhavyam211@gmail.com`
-- Integrated with one-click **"Copy Email Address"** and direct **mailto** triggers across the site.
+- Update the professional profile links in `contact.html`.
 
 ---
 
 ## 🛠️ How to Add Future Projects
-Open `projects.html` and simply add a new project card:
-```html
-<div class="glass-card project-card" data-category="ai">
-  <div style="display: flex; justify-content: space-between; align-items: flex-start;">
-    <div class="card-icon">🚀</div>
-    <span class="card-badge">SEMESTER 2</span>
-  </div>
-  <h3 style="font-size: 1.3rem; margin-bottom: 10px;">Your Next Project Title</h3>
-  <p style="color: var(--text-muted); font-size: 0.92rem; margin-bottom: 16px;">
-    Brief summary of what your model or application achieves...
-  </p>
-  <div class="tag-list" style="margin-bottom: 20px;">
-    <span class="tech-tag">Python</span>
-    <span class="tech-tag">PyTorch</span>
-  </div>
-  <button class="btn btn-secondary btn-open-modal" data-project="your-proj-id" style="width: 100%;">
-    <span>Inspect Project Details ↗</span>
-  </button>
-</div>
-```
-Then define its modal details in `assets/js/main.js` inside `projectDetails`.
+Copy a project article in `projects.html`. Describe the problem, implementation, technologies and your contribution. Set the repository and live demo links, then update the project summary in `assets/js/chatbot.js`.
 
 ---
 

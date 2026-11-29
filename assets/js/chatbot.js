@@ -53,46 +53,32 @@
 
   const knowledgeBase = [
     {
-      keywords: ['hi', 'hello', 'hey', 'start', 'greetings', 'who are you', 'bhavya', 'intro'],
-      reply: `👋 Hello! I am **Bhavya's AI Assistant**. Welcome to the portfolio of **Bhavya Manish Sheth**, a dedicated 1st-year **CSE (Artificial Intelligence & Machine Learning)** undergraduate student! You can ask me about Bhavya's academic journey, technical projects, creative hobbies, or how to get in touch at **shethbhavyam211@gmail.com**.`
+      keywords: ['contact', 'email', 'reach', 'linkedin'],
+      reply: 'Email [Bhavya](mailto:shethbhavyam211@gmail.com) or find his GitHub and LinkedIn on the [contact page](contact.html).'
     },
     {
-      keywords: ['about', 'education', 'college', '1st year', 'first year', 'degree', 'cse', 'ai & ml'],
-      reply: `🎓 **About Bhavya Manish Sheth:**
-• Currently pursuing **B.Tech in Computer Science & Engineering (AI & ML)** — 1st Year.
-• Focused on mastering computer science fundamentals: C, Python, Data Structures, Discrete Mathematics, and Linear Algebra for Machine Learning.
-• Check out the **[About Page](about.html)** to read his full background and academic milestones!`
+      keywords: ['open source', 'open-source', 'contributions', 'pull request', 's&ai'],
+      reply: 'The [S&AI contributions section](projects.html#contributions) lists Bhavya’s course work and links to the trackers.'
     },
     {
-      keywords: ['projects', 'code', 'work', 'build', 'github', 'model'],
-      reply: `🛠️ **Bhavya's Highlighted Projects:**
-1. **Academic Performance Predictor:** ML regression model analyzing student study habits to predict grades.
-2. **Interactive Algorithm Visualizer:** Dynamic visual engine for sorting and pathfinding algorithms.
-3. **Smart Task & Habit Tracker:** Clean web productivity application with local persistence.
-4. **Portfolio AI Agent:** This conversational frontend assistant with Web Audio synthesis!
-Explore all demos on the **[Projects Page](projects.html)**!`
+      keywords: ['project', 'website', 'build'],
+      reply: 'Bhavya’s projects include a streetwear storefront, a computer quiz, a Cristiano Ronaldo tribute and a shopping cart experiment. Find the code and demos on the [projects page](projects.html).'
     },
     {
-      keywords: ['skills', 'tech', 'stack', 'languages', 'python', 'tools'],
-      reply: `💻 **Core Technical Toolkit:**
-• **Languages:** Python, C, JavaScript, HTML5, CSS3
-• **AI & ML Foundations:** NumPy, Pandas, Scikit-Learn basics, Linear Algebra & Calculus
-• **Developer Tools:** Git, VS Code, Linux terminal, Canva / UI prototyping.`
+      keywords: ['skills', 'python', 'html', 'css'],
+      reply: 'Bhavya uses HTML and CSS for websites and Python for tasks such as counting processes in system logs. See [skills and code samples](about.html#skills).'
     },
     {
-      keywords: ['hobbies', 'interests', 'free time', 'art', 'astronomy', 'creative'],
-      reply: `🎨 **Bhavya's Hobbies & Interests:**
-• **Creative Coding:** Algorithmic visual generators and generative canvas art.
-• **Astronomy & Space Exploration:** Avid fan of deep-space science, cosmology, and rocketry missions.
-• **Strategic Gaming & Chess:** Enjoys logic puzzles, chess, and tactical problem-solving.
-• **Tech & Sci-Fi Reading:** Keeping up with breakthroughs in artificial intelligence and future technology.
-Visit the **[Hobbies Page](hobbies.html)** to see an interactive generative visualizer!`
+      keywords: ['education', 'studying', 'degree', 'college', 'certificate', 'year'],
+      reply: 'Bhavya is a first-year B.Tech student in Computer Science (AI & ML) at Newton School of Technology, ADYPU in Pune, in the 2026–2030 batch. See his [education and achievements](about.html#education).'
     },
     {
-      keywords: ['contact', 'email', 'reach', 'message', 'hire', 'collaborate'],
-      reply: `📫 **Get in Touch with Bhavya:**
-• **Direct Email:** [shethbhavyam211@gmail.com](mailto:shethbhavyam211@gmail.com)
-• You can also send a message directly through the **[Contact Page](contact.html)**!`
+      keywords: ['hobbies', 'interests'],
+      reply: 'Visit the [hobbies page](hobbies.html) for Bhavya’s interests and the interactive art canvas.'
+    },
+    {
+      keywords: ['hello', 'hey', 'who', 'about', 'bhavya'],
+      reply: 'Bhavya Manish Sheth is a first-year computer science student from Pune focusing on web development and open source. Read his [background](about.html).'
     }
   ];
 
@@ -103,7 +89,7 @@ Visit the **[Hobbies Page](hobbies.html)** to see an interactive generative visu
         return item.reply;
       }
     }
-    return `💡 Thanks for asking! I'm Bhavya's portfolio assistant. You can ask me about Bhavya's **education**, **1st-year AI/ML projects**, **skills**, **hobbies**, or reach out to him directly at **shethbhavyam211@gmail.com**.`;
+    return `💡 Thanks for asking! I'm Bhavya's portfolio assistant. You can ask me about Bhavya's **education**, **web projects**, **skills**, **hobbies**, or reach out to him directly at **shethbhavyam211@gmail.com**.`;
   }
 
   function appendMessage(text, sender = 'bot') {
@@ -116,7 +102,11 @@ Visit the **[Hobbies Page](hobbies.html)** to see an interactive generative visu
       .replace(/\[(.*?)\]\((.*?)\)/g, '<a href="$2" style="text-decoration: underline; color: #81e9e6; font-weight:600;">$1</a>')
       .replace(/\n/g, '<br>');
 
-    bubble.innerHTML = formatted;
+    if (sender === 'bot') {
+      bubble.innerHTML = formatted;
+    } else {
+      bubble.textContent = text;
+    }
     messagesContainer.appendChild(bubble);
     messagesContainer.scrollTop = messagesContainer.scrollHeight;
 

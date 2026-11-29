@@ -16,7 +16,7 @@
 <body>
 
   <!-- Ambient Dynamic Particle Background -->
-  <canvas id="ambient-canvas"></canvas>
+  <canvas id="ambient-canvas" aria-hidden="true"></canvas>
 
   <!-- Site Header -->
   <header class="site-header">
@@ -31,7 +31,7 @@
 
       <ul class="nav-menu" id="navMenu">
         <li><a href="index.html" class="nav-link">Home</a></li>
-        <li><a href="about.html" class="nav-link active">About</a></li>
+        <li><a href="about.html" class="nav-link active" aria-current="page">About</a></li>
         <li><a href="projects.html" class="nav-link">Projects</a></li>
         <li><a href="hobbies.html" class="nav-link">Hobbies</a></li>
         <li><a href="contact.html" class="nav-link">Contact</a></li>
@@ -42,141 +42,39 @@
           <span class="status-dot"></span>
           <span>shethbhavyam211@gmail.com</span>
         </a>
-        <button class="mobile-toggle" id="mobileToggle" aria-label="Toggle Navigation">☰</button>
+        <button class="mobile-toggle" id="mobileToggle" aria-label="Toggle navigation" aria-expanded="false" aria-controls="navMenu">☰</button>
       </div>
     </div>
   </header>
 
-  <!-- Page Header -->
-  <section style="padding: 60px 0 30px 0;">
-    <div class="container">
-      <span class="section-tag">BIOGRAPHY & ACADEMIC PROFILE</span>
-      <h1 style="font-size: clamp(2.4rem, 4vw, 3.4rem); margin-bottom: 16px;">
-        About <span class="text-gradient">Bhavya Manish Sheth</span>
-      </h1>
-      <p style="color: var(--text-muted); font-size: 1.15rem; max-width: 780px;">
-        First-year undergraduate student in Computer Science & Engineering with a focused specialization in Artificial Intelligence & Machine Learning.
-      </p>
-    </div>
-  </section>
+  <main>
+<section class="container"><p class="eyebrow">Background</p><h1 class="folio-heading">About me</h1><p class="lead">I’m Bhavya Manish Sheth, from Pune, Maharashtra. I’m in my first year of a B.Tech in Computer Science (AI &amp; ML) at Newton School of Technology, Pune. I’m focusing on web development and open source. My goal is to build websites that people enjoy using and contribute changes that other developers can build on.</p></section>
+<section class="container compact" id="skills"><h2 class="folio-heading">Skills</h2>
+  <div class="folio-grid">
+    <article class="folio-card"><p class="eyebrow">Web development</p><h3>HTML &amp; CSS</h3><p>I use HTML to organize product content and CSS to design layouts for the Nirman streetwear storefront.</p><div class="folio-links"><a href="https://github.com/shethbhavyam211-ai/Nirman-Hackathon-Streetwear_Brand-Website-Code/blob/8477520b4e343ed3591772892ba40a76f3ee9c4a/index.html">Read the HTML</a><a href="https://github.com/shethbhavyam211-ai/Nirman-Hackathon-Streetwear_Brand-Website-Code/blob/8477520b4e343ed3591772892ba40a76f3ee9c4a/style.css">Read the CSS</a></div></article>
+    <article class="folio-card"><p class="eyebrow">Programming</p><h3>Python</h3><p>I wrote a command-line script that reads a system log, counts lines containing a chosen process name and reports the five most frequent values in a selected field.</p><a href="https://github.com/shethbhavyam211-ai/System-logs/blob/963ac42beb7778464d8f99d5323d7783608aa40b/count.py">Read my Python log analyzer</a></article>
+  </div>
+</section>
+<section class="container" id="education"><p class="eyebrow">Education</p><h2 class="folio-heading">Newton School of Technology</h2><p class="lead">ADYPU, Pune · B.Tech in Computer Science (AI &amp; ML)<br>First year · 2026–2030 · Expected graduation in 2030</p>
+<h2 class="gallery-title">Certificates and achievements</h2><div class="folio-grid">
+    <article class="folio-card certificate"><a href="assets/images/certificates/vestra.jpg"><img src="assets/images/certificates/vestra.jpg" loading="lazy" alt="Open the full Vestra · The Last Market certificate for Bhavya M Sheth"></a>
+      <div><p class="eyebrow">31 October 2026 · Third place</p><h3>Vestra · The Last Market</h3><p>I competed with Team Intel in a five-round trading simulation organized by Shark Sphere at NST Pune.</p><div class="folio-links"><a href="assets/images/certificates/vestra.jpg">View certificate</a><a href="https://vestra.shark-sphere.com/certificate">Organizer’s certificate portal</a></div></div>
+    </article>
+    <article class="folio-card certificate"><a href="assets/images/certificates/archon.jpg"><img src="assets/images/certificates/archon.jpg" loading="lazy" alt="Open the full Project Archon certificate for Bhavya M Sheth"></a>
+      <div><p class="eyebrow">6 September 2026</p><h3>Project Archon</h3><p>I participated in NST-SDC’s month-long program on development tools, collaborative workflows and project building.</p><a href="assets/images/certificates/archon.jpg">View certificate</a></div>
+    </article>
+    <article class="folio-card certificate"><a href="assets/images/certificates/klyth.jpg"><img src="assets/images/certificates/klyth.jpg" loading="lazy" alt="Open the full Klyth Money Champion certificate for Bhavya M Sheth"></a>
+      <div><p class="eyebrow">2026</p><h3>Klyth Money Champion</h3><p>I scored 79/100 in the Klyth Money Champion event.</p><a href="assets/images/certificates/klyth.jpg">View certificate</a></div>
+    </article>
+    <article class="folio-card certificate"><a href="assets/images/certificates/python-ai.jpg"><img src="assets/images/certificates/python-ai.jpg" loading="lazy" alt="Open the full Python Using AI certificate for Bhavya M Sheth"></a>
+      <div><p class="eyebrow">31 May 2026</p><h3>Python Using AI</h3><p>I completed the AI for Techies workshop on writing and debugging Python and creating interactive visualizations.</p><div class="folio-links"><a href="assets/images/certificates/python-ai.jpg">View certificate</a><a href="https://certx.in/certificate/27431ebc-ac17-43c8-9713-f5b20ad95b991392407">Verify with issuer</a></div></div>
+    </article>
+    <article class="folio-card certificate"><a href="assets/images/certificates/ai-tools.jpg"><img src="assets/images/certificates/ai-tools.jpg" loading="lazy" alt="Open the full AI Tools &amp; Claude certificate for Bhavya M Sheth"></a>
+      <div><p class="eyebrow">29 November 2026</p><h3>AI Tools &amp; Claude</h3><p>I completed the Be10x workshop on using AI for presentations, data analysis and debugging.</p><a href="assets/images/certificates/ai-tools.jpg">View certificate</a></div>
+    </article>
+</div></section>
+  </main>
 
-  <!-- Personal Story & Mission -->
-  <section style="padding-top: 10px;">
-    <div class="container">
-      <div style="display: grid; grid-template-columns: 0.85fr 1.15fr; gap: 40px; align-items: start;">
-        
-        <!-- Profile Card -->
-        <div class="glass-card" style="text-align: center; padding: 36px 28px;">
-          <img src="assets/images/bhavya_avatar.jpg" alt="Bhavya Manish Sheth" style="width: 140px; height: 140px; border-radius: 50%; border: 3px solid var(--c-teal); margin: 0 auto 20px auto; object-fit: cover; box-shadow: var(--shadow-card), 0 0 20px rgba(79, 212, 210, 0.4);">
-          <h2 style="font-size: 1.5rem; margin-bottom: 4px;">Bhavya Manish Sheth</h2>
-          <div style="color: var(--c-mint); font-family: var(--font-mono); font-size: 0.85rem; margin-bottom: 16px;">B.Tech CSE (AI & ML) • Year 1</div>
-          
-          <div style="background: rgba(19, 44, 145, 0.3); border: 1px solid var(--border-subtle); border-radius: var(--radius-sm); padding: 14px; text-align: left; font-size: 0.88rem; margin-bottom: 20px;">
-            <div style="margin-bottom: 8px;">📍 <strong>Focus:</strong> Machine Learning & Data Structures</div>
-            <div style="margin-bottom: 8px;">✉️ <strong>Email:</strong> <span class="mono" style="color: var(--c-cream);">shethbhavyam211@gmail.com</span></div>
-            <div>⚡ <strong>Status:</strong> Available for student hackathons & collaborative projects</div>
-          </div>
-
-          <div style="display: flex; gap: 10px; justify-content: center;">
-            <a href="contact.html" class="btn btn-primary" style="width: 100%;">Contact Me</a>
-          </div>
-        </div>
-
-        <!-- Narrative Content -->
-        <div style="display: flex; flex-direction: column; gap: 24px;">
-          
-          <div class="glass-card">
-            <h3 style="font-size: 1.4rem; color: var(--c-cream); margin-bottom: 14px;">My Journey & Passion</h3>
-            <p style="color: var(--text-muted); font-size: 0.98rem; margin-bottom: 14px; line-height: 1.7;">
-              I began my engineering journey driven by a fascination with how mathematical abstractions translate into intelligent computing systems. Currently in my <strong>1st Year of B.Tech in Computer Science & Engineering (Artificial Intelligence & Machine Learning)</strong>, I am actively building a solid foundation in computer architecture, structured C programming, Python, and statistical mathematics.
-            </p>
-            <p style="color: var(--text-muted); font-size: 0.98rem; line-height: 1.7;">
-              I believe that real software excellence comes from understanding fundamentals deeply—whether it's managing algorithmic time complexity, understanding matrix operations in deep neural networks, or crafting intuitive, responsive user experiences.
-            </p>
-          </div>
-
-          <!-- Technical Toolkit -->
-          <div class="glass-card">
-            <h3 style="font-size: 1.4rem; color: var(--c-teal); margin-bottom: 14px;">Technical Skills & Competencies</h3>
-            
-            <div style="display: flex; flex-direction: column; gap: 16px;">
-              <div>
-                <div style="font-weight: 600; font-size: 0.95rem; margin-bottom: 6px; color: #fff;">Programming Languages:</div>
-                <div class="tag-list" style="margin-top: 0; padding-top: 0;">
-                  <span class="tech-tag" style="border-color: var(--c-teal);">Python 3</span>
-                  <span class="tech-tag">C Language</span>
-                  <span class="tech-tag">JavaScript (ES6+)</span>
-                  <span class="tech-tag">HTML5 / CSS3</span>
-                </div>
-              </div>
-
-              <div>
-                <div style="font-weight: 600; font-size: 0.95rem; margin-bottom: 6px; color: #fff;">AI & Machine Learning Foundations:</div>
-                <div class="tag-list" style="margin-top: 0; padding-top: 0;">
-                  <span class="tech-tag">NumPy</span>
-                  <span class="tech-tag">Pandas</span>
-                  <span class="tech-tag">Scikit-Learn Basics</span>
-                  <span class="tech-tag">Linear Algebra</span>
-                  <span class="tech-tag">Probability & Statistics</span>
-                </div>
-              </div>
-
-              <div>
-                <div style="font-weight: 600; font-size: 0.95rem; margin-bottom: 6px; color: #fff;">Tools & Methodologies:</div>
-                <div class="tag-list" style="margin-top: 0; padding-top: 0;">
-                  <span class="tech-tag">Git & GitHub</span>
-                  <span class="tech-tag">VS Code</span>
-                  <span class="tech-tag">Linux / Unix Shell</span>
-                  <span class="tech-tag">Jupyter Notebooks</span>
-                </div>
-              </div>
-            </div>
-          </div>
-
-        </div>
-
-      </div>
-    </div>
-  </section>
-
-  <!-- Academic Timeline -->
-  <section style="background: rgba(14, 25, 69, 0.45); border-top: 1px solid var(--border-subtle); border-bottom: 1px solid var(--border-subtle);">
-    <div class="container">
-      <div class="section-header">
-        <span class="section-tag">Education Roadmap</span>
-        <h2 class="section-title">Academic Timeline</h2>
-        <p class="section-desc">Milestones in my educational and technical development.</p>
-      </div>
-
-      <div class="timeline">
-        
-        <div class="timeline-item">
-          <div class="timeline-dot"></div>
-          <div class="timeline-content">
-            <div class="timeline-date">2026 – PRESENT • CURRENT UNDERGRADUATE</div>
-            <h3 style="font-size: 1.2rem; margin-bottom: 6px;">B.Tech in Computer Science & Engineering (AI & ML)</h3>
-            <p style="color: var(--text-muted); font-size: 0.92rem;">
-              First Year Undergrad coursework focusing on Programming & Problem Solving in C/Python, Data Structures, Calculus & Linear Algebra, Engineering Physics, and introductory Machine Learning principles.
-            </p>
-          </div>
-        </div>
-
-        <div class="timeline-item">
-          <div class="timeline-dot"></div>
-          <div class="timeline-content">
-            <div class="timeline-date">FOUNDATIONAL EDUCATION</div>
-            <h3 style="font-size: 1.2rem; margin-bottom: 6px;">Higher Secondary Education (Science - PCM & CS)</h3>
-            <p style="color: var(--text-muted); font-size: 0.92rem;">
-              Developed core analytical rigor in Physics, Chemistry, and Advanced Mathematics, alongside computer science foundations.
-            </p>
-          </div>
-        </div>
-
-      </div>
-    </div>
-  </section>
-
-  <!-- Site Footer -->
   <footer class="site-footer">
     <div class="container footer-content">
       <div class="footer-text">
